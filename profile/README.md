@@ -11,10 +11,10 @@ We connect industrial buyers, machinery dealers, appraisers, and AI procurement 
 | Repository | Description | Format / Stack |
 |---|---|---|
 | [`wesellmachines-mcp`](https://github.com/wesellmachines/wesellmachines-mcp) | Installable **Model Context Protocol (MCP)** server & CLI for searching live WeSellMachines.com stock, active buyer demand (`sourcing-now`), and submitting human-reviewed RFQs | Python · MCP · CLI · OpenAPI 3.1 |
+| [`used-machinery-taxonomy`](https://github.com/wesellmachines/used-machinery-taxonomy) | Open 33-language taxonomy of **318 industrial machinery categories** (26 sectors + 292 equipment types) mapped to **HS 2022**, **EU CN 2026** & **UNSPSC v26** (`CC-BY-4.0`) | JSON · CSV · SQL · JSON Schema |
 | [`Spartacus-Machinery/a2machine-agent`](https://github.com/Spartacus-Machinery/a2machine-agent) | Multi-protocol industrial machinery agent manifests & examples (**A2A v1.0**, **MCP Streamable HTTP**, **OpenAPI 3.1**, **Poppy 1.0**) | JSON-RPC · REST · MCP |
 
 ### Coming Next (Public Roadmap)
-- **`used-machinery-taxonomy`** — Multilingual industrial machinery taxonomy (33 languages) mapped to HS / CN & UNSPSC codes (`CC-BY-4.0`)
 - **`industrial-machinery-manufacturers`** — Open structured directory of 300+ global OEMs (origin, status, M&A history, machine series)
 - **`used-machinery-inspection-checklists`** — Engineering pre-purchase inspection checklists with interactive printable PDF web app (GitHub Pages)
 - **`european-used-machinery-price-index`** — Quarterly anonymized European used machinery depreciation & price benchmarks
@@ -27,7 +27,7 @@ Browse live inventory on **[WeSellMachines.com](https://www.wesellmachines.com/)
 
 - [Woodworking Machinery](https://www.wesellmachines.com/woodworking-machinery/) (CNC routers, edgebanders, panel saws, moulders)
 - [Metal Processing Machinery](https://www.wesellmachines.com/metal-processing-machinery/) (CNC lathes, machining centers, presses, lasers, saws)
-- [Printing Machines](https://www.wesellmachines.com/printing-machines/) (flexo, offset, die-cutting, converting)
+- [Printing Machinery](https://www.wesellmachines.com/printing-machinery/) (flexo, offset, die-cutting, converting)
 - [Plastic Processing Machinery](https://www.wesellmachines.com/plastic-processing-machinery/) (injection molding, extrusion, granulators)
 - [Construction Machinery](https://www.wesellmachines.com/construction-machinery/)
 - [Machinery Brands Directory](https://www.wesellmachines.com/brands/)
